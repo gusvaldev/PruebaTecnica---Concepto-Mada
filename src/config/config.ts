@@ -4,7 +4,7 @@ import dotenv from "dotenv";
 dotenv.config();
 
 const sequelize = new Sequelize(
-  "postgresql://postgres:mommyFrieren0603@db.mqvtdwugteezfmuzhilp.supabase.co:5432/postgres",
+  "postgresql://postgres:gusPruebaTecnica123@db.mqvtdwugteezfmuzhilp.supabase.co:5432/postgres",
 );
 
 export const connectDatabase = async () => {
