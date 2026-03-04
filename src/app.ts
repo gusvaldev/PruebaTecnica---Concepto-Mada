@@ -2,10 +2,11 @@ import express from "express";
 import { connectDatabase, sequelize } from "./config/config.js";
 import type { Application } from "express";
 import { router } from "./routes/productRoute.js";
-
+import cors from "cors";
 const app: Application = express();
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
+app.use(cors());
 app.use(router);
 
 const PORT = process.env.PORT || 3000;

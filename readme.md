@@ -14,7 +14,7 @@ PASOS PARA PODER EJECUTAR EL PROYECTO LOCALMENTE
 1. Clonar el repositorio
 
 - git clone https://github.com/gusvaldev/PruebaTecnica---Concepto-Mada.git
-- cd ConceptoMada_ExpressJS
+- cd PruebaTecnica---Concepto-Mada
 
 2. Instalar las dependencias del proyecto
 
